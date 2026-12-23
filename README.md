@@ -9,6 +9,8 @@ KokosWeb/
 ├── index.html       # Página principal
 ├── css/
 │   └── styles.css   # Estilos compartidos y diseño adaptable
+├── imagenes/
+│   └── README.md    # Guía para guardar las imágenes
 ├── miembros/
 │   ├── alex.html    # Una página independiente por miembro
 │   ├── lucia.html
@@ -33,3 +35,7 @@ Cada persona puede crear una rama y editar su propio archivo dentro de `miembros
 ## Cómo personalizarla
 
 Edita la página correspondiente dentro de `miembros/` para cambiar su descripción y anécdotas. Modifica `css/styles.css` para cambiar los estilos compartidos y `index.html` para editar la portada o el menú.
+
+## Cómo añadir imágenes
+
+Guarda las fotos en `imagenes/` y enlázalas desde el HTML usando rutas relativas, por ejemplo `imagenes/foto.jpg`. Consulta `imagenes/README.md` para ver recomendaciones de nombres y formatos.
